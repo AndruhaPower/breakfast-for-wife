@@ -1,0 +1,31 @@
+/* Кастомные шрифты (опционально) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Анимация появления карточек */
+.breakfast-card {
+    animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Плавная анимация при наведении на фото */
+.breakfast-card img {
+    transition: transform 0.3s ease;
+}
+
+.breakfast-card:hover img {
+    transform: scale(1.1);
+}
